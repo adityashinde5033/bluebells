@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Local tooling
+.claude/
+
+# Raw, unprocessed photos (the site uses the optimised copies in images/)
+imgs/
